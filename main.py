@@ -20,7 +20,8 @@ Pick: 1 - understatement, one turn, said out loud in a hallway.
 import os
 
 # Pass 2: "Honestly?" cut; the turn is faster without the throat-clear.
-TEXT = "It was done Friday. Then I read it."
+# Pass 3 (review): one sentence, said aloud, with the beat kept by "and then".
+TEXT = "It was done Friday, and then I read it."
 LIMIT = 140
 
 
