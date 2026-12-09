@@ -19,7 +19,8 @@ Pick: 1 - understatement, one turn, said out loud in a hallway.
 """
 import os
 
-TEXT = "Honestly? I finished it on Friday. Then I read it."
+# Pass 2: "Honestly?" cut; the turn is faster without the throat-clear.
+TEXT = "It was done Friday. Then I read it."
 LIMIT = 140
 
 
